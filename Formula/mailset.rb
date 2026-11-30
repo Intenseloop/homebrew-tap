@@ -2,28 +2,28 @@
 class Mailset < Formula
   desc "Real mailboxes for every address on your domains, from the terminal"
   homepage "https://mailset.app"
-  version "0.5.2"
+  version "0.6.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://cdn.mailset.app/download/cli/0.5.2/mailset-cli-darwin-arm64-0.5.2.tgz"
-      sha256 "a6d8da7b6de6ff590c60b6f56c8f7603dbc851bc9eeb4e1a0ec04f6821dfcbd3"
+      url "https://cdn.mailset.app/download/cli/0.6.0/mailset-cli-darwin-arm64-0.6.0.tgz"
+      sha256 "60d5a2e41ba03d3f9208d96404d49656e2ee3e86d22b878723d85d7de4f43555"
     end
     on_intel do
-      url "https://cdn.mailset.app/download/cli/0.5.2/mailset-cli-darwin-x64-0.5.2.tgz"
-      sha256 "7504cb6e2786b61672f4afc69fe08b81786914747e6c17ef2a162aaa0226112a"
+      url "https://cdn.mailset.app/download/cli/0.6.0/mailset-cli-darwin-x64-0.6.0.tgz"
+      sha256 "c0a436f6fdfb077967026ac24e4bd4a6b9fbfb310aa22a27789fccc32ddbf43b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://cdn.mailset.app/download/cli/0.5.2/mailset-cli-linux-arm64-0.5.2.tgz"
-      sha256 "dbc9bba2c2e889788af525191565206f9f2093be76234b7d0df06b5d026584ff"
+      url "https://cdn.mailset.app/download/cli/0.6.0/mailset-cli-linux-arm64-0.6.0.tgz"
+      sha256 "1f10295acabf22f6347da851b3fd14827f3a3d6d96738d2bf38a06a9be406d02"
     end
     on_intel do
-      url "https://cdn.mailset.app/download/cli/0.5.2/mailset-cli-linux-x64-0.5.2.tgz"
-      sha256 "819239f2f22f4e0398418a17f019651a1dbb705cab840b0577c3521819b7780d"
+      url "https://cdn.mailset.app/download/cli/0.6.0/mailset-cli-linux-x64-0.6.0.tgz"
+      sha256 "8c008c3eb0662d74c40721e1ceb79b84034d87f157f8aff24eb21e175b82e9fc"
     end
   end
 
