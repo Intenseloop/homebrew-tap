@@ -6,23 +6,23 @@ class Blindkey < Formula
 
   on_macos do
     on_arm do
-      url "https://cdn.blindkey.sh/cli/0.1.0/blindkey-darwin-arm64-0.1.0.tgz"
-      sha256 "a6f4db41a3ce2015a69d54a2781247c8ad5ef6fddc3d2d2d76a7fa3f8d667f73"
+      url "https://cdn.blindkey.sh/cli/0.1.1/blindkey-darwin-arm64-0.1.1.tgz"
+      sha256 "cce2e6084e5f32dc464e75c9f9218f1c4a1b941678c8d40ebe3beae1bb2d82a8"
     end
     on_intel do
-      url "https://cdn.blindkey.sh/cli/0.1.0/blindkey-darwin-x64-0.1.0.tgz"
-      sha256 "8e16652514766809af13ef1a9084d570f9fbc7faaf6283516797a8388120ce37"
+      url "https://cdn.blindkey.sh/cli/0.1.1/blindkey-darwin-x64-0.1.1.tgz"
+      sha256 "1c66831166a29bab778bf150b9f5d920fe7d977e235576fbca828701acb508bf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://cdn.blindkey.sh/cli/0.1.0/blindkey-linux-arm64-0.1.0.tgz"
-      sha256 "097c00c0d57c4a30ea377bd3c0b41c70a16cb5d02a647ad6dd19d9839c8ebe19"
+      url "https://cdn.blindkey.sh/cli/0.1.1/blindkey-linux-arm64-0.1.1.tgz"
+      sha256 "ce82b05145bb4636930c49f78e40d0c9a24cfd8b7e56d174592b89725c10e9e5"
     end
     on_intel do
-      url "https://cdn.blindkey.sh/cli/0.1.0/blindkey-linux-x64-0.1.0.tgz"
-      sha256 "9af46cb4c62773293d857d8258f27e16523cea2bdec31b78709f23dc7f093c42"
+      url "https://cdn.blindkey.sh/cli/0.1.1/blindkey-linux-x64-0.1.1.tgz"
+      sha256 "eb23a55b7bb147701314b436377e6bb8551532197688e1ab38156595254fe203"
     end
   end
 
